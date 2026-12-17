@@ -1,0 +1,16 @@
+name = "erdos117"
+defaultTargets = ["Erdos117Exact"]
+
+[leanOptions]
+autoImplicit = false
+relaxedAutoImplicit = false
+
+[[require]]
+name = "cfsg"
+git = "https://github.com/AxiomMath/CFSG.git"
+rev = "965a0775e82217494217503621b843e1b0e1e337"
+
+[[lean_lib]]
+name = "Erdos117Exact"
+roots = ["Erdos117Exact"]
+requiresModuleSystem = true

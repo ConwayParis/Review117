@@ -1,0 +1,17 @@
+{
+  "files.watcherExclude": {
+    "**/.lake/**": true,
+    "**/verification/**": true
+  },
+  "search.exclude": {
+    "**/.lake/**": true,
+    "**/verification/**": true
+  },
+  "files.exclude": {
+    "**/.lake": true
+  },
+  "files.encoding": "utf8",
+  "[lean4]": {
+    "editor.formatOnSave": false
+  }
+}

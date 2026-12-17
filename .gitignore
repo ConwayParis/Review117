@@ -1,0 +1,10 @@
+/.lake/
+/verification/
+*.olean
+*.olean.*
+*.ilean
+*.ir
+*.ir.sig
+__pycache__/
+*.pyc
+.DS_Store
